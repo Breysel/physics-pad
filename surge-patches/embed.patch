@@ -1,0 +1,39 @@
+diff --git a/src/common/SurgeStorage.cpp b/src/common/SurgeStorage.cpp
+index e8f1c57..5ac299b 100644
+--- a/src/common/SurgeStorage.cpp
++++ b/src/common/SurgeStorage.cpp
+@@ -79,6 +79,8 @@ SurgeStorage::SurgeStorage(const SurgeStorage::SurgeStorageConfig &config) : oth
+ 
+     if (suppliedDataPath == skipPatchLoadDataPathSentinel)
+         suppliedDataPath = "";
++    if (suppliedDataPath.empty() && !embedDataPath.empty())
++        suppliedDataPath = embedDataPath;
+ 
+     // Run at a sensible default until the audio system tells us the actual rate
+     setSamplerate(48000);
+@@ -184,6 +186,8 @@ SurgeStorage::SurgeStorage(const SurgeStorage::SurgeStorageConfig &config) : oth
+     localAppDataPath = sst::plugininfra::paths::bestLibrarySharedVendorFolderPathFor(
+         "Surge Synth Team", "Surge XT", true);
+     userDataPath = getOverridenUserPath();
++    if (!embedUserDataPath.empty())
++        userDataPath = fs::path{embedUserDataPath};
+ 
+     bool isFactoryPortable{false};
+     bool isUserPortable{false};
+diff --git a/src/common/SurgeStorage.h b/src/common/SurgeStorage.h
+index 5cb1d74..f900550 100644
+--- a/src/common/SurgeStorage.h
++++ b/src/common/SurgeStorage.h
+@@ -1580,6 +1580,12 @@ class alignas(16) SurgeStorage
+ 
+     static std::string skipPatchLoadDataPathSentinel;
+ 
++    // physics-pad embedding hook: a plugin that carries Surge inside sets these once, before it
++    // creates any storage. The factory data then comes from its own bundle and the user folder is
++    // its own, so nothing lands in ~/Documents/Surge XT and an installed Surge XT is not touched.
++    static inline std::string embedDataPath{};
++    static inline std::string embedUserDataPath{};
++
+     // In Surge XT, SurgeStorage can now keep a cache of errors it reports to the user
+     enum ErrorType
+     {

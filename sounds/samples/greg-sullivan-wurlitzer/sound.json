@@ -1,0 +1,216 @@
+{
+ "id": "greg-sullivan-wurlitzer",
+ "name": "Wurlitzer EP200",
+ "release": 0.25,
+ "gainDb": 0,
+ "detuneCents": 0,
+ "oneShot": false,
+ "samples": [
+  {
+   "root": 33,
+   "file": "33-1.flac",
+   "velLo": 1,
+   "velHi": 79,
+   "cents": 5.0,
+   "gainDb": -3.8,
+   "loopStart": 101494,
+   "loopEnd": 123544
+  },
+  {
+   "root": 40,
+   "file": "40-1.flac",
+   "velLo": 1,
+   "velHi": 79,
+   "cents": 4.0,
+   "gainDb": -4.2
+  },
+  {
+   "root": 45,
+   "file": "45-1.flac",
+   "velLo": 1,
+   "velHi": 79,
+   "cents": 2.0,
+   "gainDb": -4.7
+  },
+  {
+   "root": 51,
+   "file": "51-1.flac",
+   "velLo": 1,
+   "velHi": 79,
+   "cents": 9.0,
+   "gainDb": -5.1
+  },
+  {
+   "root": 56,
+   "file": "56-1.flac",
+   "velLo": 1,
+   "velHi": 79,
+   "cents": 8.0,
+   "gainDb": -5.3
+  },
+  {
+   "root": 61,
+   "file": "61-1.flac",
+   "velLo": 1,
+   "velHi": 79,
+   "cents": -4.0,
+   "gainDb": -5.3
+  },
+  {
+   "root": 66,
+   "file": "66-1.flac",
+   "velLo": 1,
+   "velHi": 79,
+   "cents": -7.0,
+   "gainDb": -5.4
+  },
+  {
+   "root": 71,
+   "file": "71-1.flac",
+   "velLo": 1,
+   "velHi": 79,
+   "cents": 5.0,
+   "gainDb": -5.2
+  },
+  {
+   "root": 79,
+   "file": "79-1.flac",
+   "velLo": 1,
+   "velHi": 79,
+   "cents": 8.0,
+   "gainDb": -5.4
+  },
+  {
+   "root": 85,
+   "file": "85-1.flac",
+   "velLo": 1,
+   "velHi": 79,
+   "cents": -6.0,
+   "gainDb": -5.6
+  },
+  {
+   "root": 92,
+   "file": "92-1.flac",
+   "velLo": 1,
+   "velHi": 79,
+   "cents": -2.0,
+   "gainDb": -5.7
+  },
+  {
+   "root": 33,
+   "file": "33-80.flac",
+   "velLo": 80,
+   "velHi": 127,
+   "cents": 5.0,
+   "gainDb": -5.3,
+   "loopStart": 110250,
+   "loopEnd": 132300
+  },
+  {
+   "root": 36,
+   "file": "36-80.flac",
+   "velLo": 80,
+   "velHi": 127,
+   "cents": 7.0,
+   "gainDb": -5.3,
+   "loopStart": 110250,
+   "loopEnd": 132300
+  },
+  {
+   "root": 41,
+   "file": "41-80.flac",
+   "velLo": 80,
+   "velHi": 127,
+   "cents": 6.0,
+   "gainDb": -5.4,
+   "loopStart": 110250,
+   "loopEnd": 132300
+  },
+  {
+   "root": 47,
+   "file": "47-80.flac",
+   "velLo": 80,
+   "velHi": 127,
+   "cents": 8.0,
+   "gainDb": -5.4,
+   "loopStart": 110250,
+   "loopEnd": 132300
+  },
+  {
+   "root": 52,
+   "file": "52-80.flac",
+   "velLo": 80,
+   "velHi": 127,
+   "cents": 2.0,
+   "gainDb": -5.4,
+   "loopStart": 106680,
+   "loopEnd": 128730
+  },
+  {
+   "root": 56,
+   "file": "56-80.flac",
+   "velLo": 80,
+   "velHi": 127,
+   "cents": 8.0,
+   "gainDb": -5.4,
+   "loopStart": 110250,
+   "loopEnd": 132300
+  },
+  {
+   "root": 61,
+   "file": "61-80.flac",
+   "velLo": 80,
+   "velHi": 127,
+   "cents": -2.0,
+   "gainDb": -5.4,
+   "loopStart": 104373,
+   "loopEnd": 126423
+  },
+  {
+   "root": 64,
+   "file": "64-80.flac",
+   "velLo": 80,
+   "velHi": 127,
+   "cents": 3.0,
+   "gainDb": -5.4
+  },
+  {
+   "root": 67,
+   "file": "67-80.flac",
+   "velLo": 80,
+   "velHi": 127,
+   "cents": -3.0,
+   "gainDb": -5.4
+  },
+  {
+   "root": 73,
+   "file": "73-80.flac",
+   "velLo": 80,
+   "velHi": 127,
+   "cents": 1.0,
+   "gainDb": -3.5
+  },
+  {
+   "root": 79,
+   "file": "79-80.flac",
+   "velLo": 80,
+   "velHi": 127,
+   "cents": 7.0,
+   "gainDb": -4.9
+  },
+  {
+   "root": 85,
+   "file": "85-80.flac",
+   "velLo": 80,
+   "velHi": 127,
+   "gainDb": -5.5
+  },
+  {
+   "root": 92,
+   "file": "92-80.flac",
+   "velLo": 80,
+   "velHi": 127,
+   "gainDb": -6.0
+  }
+ ]
+}

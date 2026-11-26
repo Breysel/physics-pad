@@ -1,0 +1,50 @@
+{
+ "id": "vcsl-hand-chimes",
+ "name": "Hand Chimes",
+ "release": 0.3,
+ "gainDb": 0,
+ "detuneCents": 0,
+ "oneShot": true,
+ "samples": [
+  {
+   "root": 48,
+   "file": "48-1.flac"
+  },
+  {
+   "root": 52,
+   "file": "52-1.flac"
+  },
+  {
+   "root": 56,
+   "file": "56-1.flac"
+  },
+  {
+   "root": 60,
+   "file": "60-1.flac"
+  },
+  {
+   "root": 64,
+   "file": "64-1.flac"
+  },
+  {
+   "root": 68,
+   "file": "68-1.flac"
+  },
+  {
+   "root": 72,
+   "file": "72-1.flac"
+  },
+  {
+   "root": 76,
+   "file": "76-1.flac"
+  },
+  {
+   "root": 80,
+   "file": "80-1.flac"
+  },
+  {
+   "root": 84,
+   "file": "84-1.flac"
+  }
+ ]
+}

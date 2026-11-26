@@ -1,0 +1,297 @@
+{
+ "id": "greg-sullivan-cp80",
+ "name": "Yamaha CP80",
+ "release": 0.25,
+ "gainDb": 0,
+ "detuneCents": 0,
+ "oneShot": false,
+ "samples": [
+  {
+   "root": 27,
+   "file": "27-1.flac",
+   "velLo": 1,
+   "velHi": 79,
+   "gainDb": -2.0,
+   "loopStart": 110250,
+   "loopEnd": 132300
+  },
+  {
+   "root": 34,
+   "file": "34-1.flac",
+   "velLo": 1,
+   "velHi": 79,
+   "gainDb": -3.0,
+   "loopStart": 110250,
+   "loopEnd": 132300
+  },
+  {
+   "root": 42,
+   "file": "42-1.flac",
+   "velLo": 1,
+   "velHi": 79,
+   "gainDb": -4.0,
+   "loopStart": 110250,
+   "loopEnd": 132300
+  },
+  {
+   "root": 50,
+   "file": "50-1.flac",
+   "velLo": 1,
+   "velHi": 79,
+   "gainDb": -6.0,
+   "loopStart": 110250,
+   "loopEnd": 132300
+  },
+  {
+   "root": 57,
+   "file": "57-1.flac",
+   "velLo": 1,
+   "velHi": 79,
+   "gainDb": -6.0,
+   "loopStart": 110250,
+   "loopEnd": 132300
+  },
+  {
+   "root": 63,
+   "file": "63-1.flac",
+   "velLo": 1,
+   "velHi": 79,
+   "gainDb": -6.0,
+   "loopStart": 110250,
+   "loopEnd": 132300
+  },
+  {
+   "root": 68,
+   "file": "68-1.flac",
+   "velLo": 1,
+   "velHi": 79,
+   "gainDb": -6.0,
+   "loopStart": 110250,
+   "loopEnd": 132300
+  },
+  {
+   "root": 72,
+   "file": "72-1.flac",
+   "velLo": 1,
+   "velHi": 79,
+   "gainDb": -6.0,
+   "loopStart": 110250,
+   "loopEnd": 132300
+  },
+  {
+   "root": 80,
+   "file": "80-1.flac",
+   "velLo": 1,
+   "velHi": 79,
+   "gainDb": -6.0,
+   "loopStart": 110250,
+   "loopEnd": 132300
+  },
+  {
+   "root": 85,
+   "file": "85-1.flac",
+   "velLo": 1,
+   "velHi": 79,
+   "gainDb": -6.0,
+   "loopStart": 110250,
+   "loopEnd": 132300
+  },
+  {
+   "root": 91,
+   "file": "91-1.flac",
+   "velLo": 1,
+   "velHi": 79,
+   "gainDb": -6.0,
+   "loopStart": 110250,
+   "loopEnd": 132300
+  },
+  {
+   "root": 97,
+   "file": "97-1.flac",
+   "velLo": 1,
+   "velHi": 79,
+   "gainDb": -6.0,
+   "loopStart": 104414,
+   "loopEnd": 126464
+  },
+  {
+   "root": 102,
+   "file": "102-1.flac",
+   "velLo": 1,
+   "velHi": 79,
+   "gainDb": -6.0
+  },
+  {
+   "root": 107,
+   "file": "107-1.flac",
+   "velLo": 1,
+   "velHi": 79,
+   "gainDb": -6.0
+  },
+  {
+   "root": 27,
+   "file": "27-80.flac",
+   "velLo": 80,
+   "velHi": 127,
+   "gainDb": -2.0,
+   "loopStart": 110250,
+   "loopEnd": 132300
+  },
+  {
+   "root": 35,
+   "file": "35-80.flac",
+   "velLo": 80,
+   "velHi": 127,
+   "gainDb": -3.0,
+   "loopStart": 110250,
+   "loopEnd": 132300
+  },
+  {
+   "root": 42,
+   "file": "42-80.flac",
+   "velLo": 80,
+   "velHi": 127,
+   "gainDb": -3.0,
+   "loopStart": 110250,
+   "loopEnd": 132300
+  },
+  {
+   "root": 46,
+   "file": "46-80.flac",
+   "velLo": 80,
+   "velHi": 127,
+   "gainDb": -4.0,
+   "loopStart": 110250,
+   "loopEnd": 132300
+  },
+  {
+   "root": 50,
+   "file": "50-80.flac",
+   "velLo": 80,
+   "velHi": 127,
+   "gainDb": -6.0,
+   "loopStart": 110250,
+   "loopEnd": 132300
+  },
+  {
+   "root": 53,
+   "file": "53-80.flac",
+   "velLo": 80,
+   "velHi": 127,
+   "gainDb": -4.0,
+   "loopStart": 110250,
+   "loopEnd": 132300
+  },
+  {
+   "root": 57,
+   "file": "57-80.flac",
+   "velLo": 80,
+   "velHi": 127,
+   "gainDb": -6.0,
+   "loopStart": 110250,
+   "loopEnd": 132300
+  },
+  {
+   "root": 60,
+   "file": "60-80.flac",
+   "velLo": 80,
+   "velHi": 127,
+   "gainDb": -6.0,
+   "loopStart": 110250,
+   "loopEnd": 132300
+  },
+  {
+   "root": 63,
+   "file": "63-80.flac",
+   "velLo": 80,
+   "velHi": 127,
+   "gainDb": -6.0,
+   "loopStart": 110250,
+   "loopEnd": 132300
+  },
+  {
+   "root": 68,
+   "file": "68-80.flac",
+   "velLo": 80,
+   "velHi": 127,
+   "gainDb": -6.0,
+   "loopStart": 110250,
+   "loopEnd": 132300
+  },
+  {
+   "root": 72,
+   "file": "72-80.flac",
+   "velLo": 80,
+   "velHi": 127,
+   "gainDb": -6.0,
+   "loopStart": 110250,
+   "loopEnd": 132300
+  },
+  {
+   "root": 76,
+   "file": "76-80.flac",
+   "velLo": 80,
+   "velHi": 127,
+   "gainDb": -4.0,
+   "loopStart": 110250,
+   "loopEnd": 132300
+  },
+  {
+   "root": 80,
+   "file": "80-80.flac",
+   "velLo": 80,
+   "velHi": 127,
+   "gainDb": -3.0,
+   "loopStart": 110250,
+   "loopEnd": 132300
+  },
+  {
+   "root": 85,
+   "file": "85-80.flac",
+   "velLo": 80,
+   "velHi": 127,
+   "gainDb": -4.0,
+   "loopStart": 110250,
+   "loopEnd": 132300
+  },
+  {
+   "root": 88,
+   "file": "88-80.flac",
+   "velLo": 80,
+   "velHi": 127,
+   "gainDb": -4.0,
+   "loopStart": 110250,
+   "loopEnd": 132300
+  },
+  {
+   "root": 91,
+   "file": "91-80.flac",
+   "velLo": 80,
+   "velHi": 127,
+   "gainDb": -5.0
+  },
+  {
+   "root": 95,
+   "file": "95-80.flac",
+   "velLo": 80,
+   "velHi": 127,
+   "gainDb": -5.0,
+   "loopStart": 110250,
+   "loopEnd": 132300
+  },
+  {
+   "root": 102,
+   "file": "102-80.flac",
+   "velLo": 80,
+   "velHi": 127,
+   "gainDb": -7.0
+  },
+  {
+   "root": 107,
+   "file": "107-80.flac",
+   "velLo": 80,
+   "velHi": 127,
+   "gainDb": -5.0
+  }
+ ]
+}

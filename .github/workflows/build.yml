@@ -1,0 +1,133 @@
+# The pad's plugin: the Mac build (Apple chip + Intel) with its tests, pluginval and Apple's AU validator,
+# an unsigned installer as the release "test-plugin" (one fixed link); and the tests on Linux.
+name: build
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: build-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  mac:
+    runs-on: macos-15
+    timeout-minutes: 150
+    env:
+      NAME: physics pad test
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          submodules: recursive
+          fetch-depth: 1
+
+      - name: Tools
+        run: brew install ninja ccache
+
+      - uses: actions/cache@v4
+        with:
+          path: ~/Library/Caches/ccache
+          key: ccache-mac-${{ github.sha }}
+          restore-keys: ccache-mac-
+
+      - name: Build
+        run: |
+          start=$(date +%s)
+          BUILD_DIR=build scripts/build.sh -DCMAKE_OSX_ARCHITECTURES="arm64;x86_64" \
+            -DPAD_BUILD_ID="${GITHUB_RUN_NUMBER} (${GITHUB_SHA::7})" \
+            -DCMAKE_C_COMPILER_LAUNCHER=ccache -DCMAKE_CXX_COMPILER_LAUNCHER=ccache
+          echo "Build took $(( ($(date +%s) - start) / 60 )) minutes" | tee -a "$GITHUB_STEP_SUMMARY"
+          ccache -s | tail -5
+
+      - name: Tests (with windows)
+        run: build/pad-tests --gui | tee pad-tests.txt
+
+      - name: Size
+        run: |
+          ART=build/physics-pad_artefacts/Release
+          du -sh "$ART/VST3/$NAME.vst3" "$ART/AU/$NAME.component" "$ART/VST3/$NAME.vst3/Contents/Resources/sounds" | tee -a "$GITHUB_STEP_SUMMARY"
+
+      - name: Sign ad hoc
+        run: |
+          ART=build/physics-pad_artefacts/Release
+          codesign --force --deep --sign - "$ART/VST3/$NAME.vst3"
+          codesign --force --deep --sign - "$ART/AU/$NAME.component"
+
+      - name: pluginval and auval
+        run: |
+          ART=build/physics-pad_artefacts/Release
+          curl -sSL -o pluginval.zip https://github.com/Tracktion/pluginval/releases/latest/download/pluginval_macOS.zip
+          unzip -q pluginval.zip
+          PV=pluginval.app/Contents/MacOS/pluginval
+          "$PV" --strictness-level 10 --skip-gui-tests --validate "$ART/VST3/$NAME.vst3"
+          mkdir -p ~/Library/Audio/Plug-Ins/Components
+          cp -R "$ART/AU/$NAME.component" ~/Library/Audio/Plug-Ins/Components/
+          killall -9 AudioComponentRegistrar || true
+          auval -v aumu PpT1 Brsl
+          "$PV" --strictness-level 10 --skip-gui-tests --validate ~/Library/Audio/Plug-Ins/Components/"$NAME.component"
+
+      - name: Installer
+        run: |
+          ART=build/physics-pad_artefacts/Release
+          ROOT=pkgroot/Library/Audio/Plug-Ins
+          mkdir -p "$ROOT/VST3" "$ROOT/Components"
+          cp -R "$ART/VST3/$NAME.vst3" "$ROOT/VST3/"
+          cp -R "$ART/AU/$NAME.component" "$ROOT/Components/"
+          pkgbuild --root pkgroot --identifier club.brumm.physics-pad-test --version "0.0.$GITHUB_RUN_NUMBER" \
+            --install-location / "physics-pad-test.pkg"
+          du -sh physics-pad-test.pkg | tee -a "$GITHUB_STEP_SUMMARY"
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: physics-pad-test-${{ github.run_number }}
+          path: |
+            physics-pad-test.pkg
+            pad-tests.txt
+
+      - name: Newest build as the release "test-plugin"
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release delete test-plugin --yes --cleanup-tag || true
+          gh release create test-plugin physics-pad-test.pkg pad-tests.txt --prerelease \
+            --title "Test plugin, build ${GITHUB_RUN_NUMBER} (${GITHUB_SHA::7})" \
+            --notes "The pad's test plugin: Surge XT and the sampler inside, Surge's effects after both, Surge's own editor behind Open synth. Unsigned: macOS asks once, then Privacy & Security, Open Anyway."
+
+  linux:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          submodules: recursive
+          fetch-depth: 1
+
+      - name: Tools
+        run: |
+          sudo apt-get update -q
+          sudo apt-get install -y -q ninja-build ccache xvfb openbox libasound2-dev libxrandr-dev libxinerama-dev \
+            libxcursor-dev libfontconfig1-dev libfreetype-dev libx11-dev libxext-dev libgl1-mesa-dev libjack-jackd2-dev
+
+      - uses: actions/cache@v4
+        with:
+          path: ~/.cache/ccache
+          key: ccache-linux-${{ github.sha }}
+          restore-keys: ccache-linux-
+
+      - name: Build
+        run: BUILD_DIR=build scripts/build.sh -DCMAKE_C_COMPILER_LAUNCHER=ccache -DCMAKE_CXX_COMPILER_LAUNCHER=ccache
+
+      # JUCE's and Surge's windows need a window manager on X (bare xvfb fails with BadAtom)
+      - name: Tests (with windows, under xvfb and openbox)
+        run: xvfb-run -a sh -c 'openbox >/dev/null 2>&1 & sleep 1; build/pad-tests --gui'
+
+      - name: pluginval
+        run: |
+          curl -sSL -o pluginval.zip https://github.com/Tracktion/pluginval/releases/latest/download/pluginval_Linux.zip
+          unzip -q pluginval.zip
+          xvfb-run -a ./pluginval --strictness-level 10 --skip-gui-tests --validate "build/physics-pad_artefacts/Release/VST3/physics pad test.vst3"

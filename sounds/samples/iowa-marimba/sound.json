@@ -1,0 +1,94 @@
+{
+ "id": "iowa-marimba",
+ "name": "Marimba",
+ "release": 0.3,
+ "gainDb": 0,
+ "detuneCents": 0,
+ "oneShot": true,
+ "samples": [
+  {
+   "root": 36,
+   "file": "36-1.flac"
+  },
+  {
+   "root": 39,
+   "file": "39-1.flac"
+  },
+  {
+   "root": 42,
+   "file": "42-1.flac"
+  },
+  {
+   "root": 45,
+   "file": "45-1.flac"
+  },
+  {
+   "root": 48,
+   "file": "48-1.flac"
+  },
+  {
+   "root": 51,
+   "file": "51-1.flac"
+  },
+  {
+   "root": 54,
+   "file": "54-1.flac"
+  },
+  {
+   "root": 57,
+   "file": "57-1.flac"
+  },
+  {
+   "root": 60,
+   "file": "60-1.flac"
+  },
+  {
+   "root": 63,
+   "file": "63-1.flac"
+  },
+  {
+   "root": 66,
+   "file": "66-1.flac"
+  },
+  {
+   "root": 69,
+   "file": "69-1.flac"
+  },
+  {
+   "root": 72,
+   "file": "72-1.flac"
+  },
+  {
+   "root": 75,
+   "file": "75-1.flac"
+  },
+  {
+   "root": 78,
+   "file": "78-1.flac"
+  },
+  {
+   "root": 81,
+   "file": "81-1.flac"
+  },
+  {
+   "root": 84,
+   "file": "84-1.flac"
+  },
+  {
+   "root": 87,
+   "file": "87-1.flac"
+  },
+  {
+   "root": 90,
+   "file": "90-1.flac"
+  },
+  {
+   "root": 93,
+   "file": "93-1.flac"
+  },
+  {
+   "root": 96,
+   "file": "96-1.flac"
+  }
+ ]
+}

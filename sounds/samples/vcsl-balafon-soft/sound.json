@@ -1,0 +1,46 @@
+{
+ "id": "vcsl-balafon-soft",
+ "name": "Balafon, soft mallet",
+ "release": 0.3,
+ "gainDb": 0,
+ "detuneCents": 0,
+ "oneShot": true,
+ "samples": [
+  {
+   "root": 49,
+   "file": "49-1.flac",
+   "velLo": 1,
+   "velHi": 79
+  },
+  {
+   "root": 53,
+   "file": "53-1.flac",
+   "velLo": 1,
+   "velHi": 79
+  },
+  {
+   "root": 72,
+   "file": "72-1.flac",
+   "velLo": 1,
+   "velHi": 79
+  },
+  {
+   "root": 49,
+   "file": "49-80.flac",
+   "velLo": 80,
+   "velHi": 127
+  },
+  {
+   "root": 53,
+   "file": "53-80.flac",
+   "velLo": 80,
+   "velHi": 127
+  },
+  {
+   "root": 72,
+   "file": "72-80.flac",
+   "velLo": 80,
+   "velHi": 127
+  }
+ ]
+}

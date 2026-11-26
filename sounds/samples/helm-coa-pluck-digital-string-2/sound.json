@@ -1,0 +1,45 @@
+{
+ "id": "helm-coa-pluck-digital-string-2",
+ "name": "COA Pluck Digital String 2",
+ "release": 0.25,
+ "gainDb": 0,
+ "detuneCents": 0,
+ "oneShot": false,
+ "samples": [
+  {
+   "root": 36,
+   "file": "36-1.flac",
+   "gainDb": -4.4,
+   "loopStart": 120000,
+   "loopEnd": 144000
+  },
+  {
+   "root": 48,
+   "file": "48-1.flac",
+   "gainDb": -5.4,
+   "loopStart": 120000,
+   "loopEnd": 144000
+  },
+  {
+   "root": 60,
+   "file": "60-1.flac",
+   "gainDb": -5.2,
+   "loopStart": 120000,
+   "loopEnd": 144000
+  },
+  {
+   "root": 72,
+   "file": "72-1.flac",
+   "gainDb": -5.0,
+   "loopStart": 120000,
+   "loopEnd": 144000
+  },
+  {
+   "root": 84,
+   "file": "84-1.flac",
+   "gainDb": -5.1,
+   "loopStart": 120000,
+   "loopEnd": 144000
+  }
+ ]
+}

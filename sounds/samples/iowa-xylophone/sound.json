@@ -1,0 +1,70 @@
+{
+ "id": "iowa-xylophone",
+ "name": "Xylophone",
+ "release": 0.3,
+ "gainDb": 0,
+ "detuneCents": 0,
+ "oneShot": true,
+ "samples": [
+  {
+   "root": 65,
+   "file": "65-1.flac"
+  },
+  {
+   "root": 68,
+   "file": "68-1.flac"
+  },
+  {
+   "root": 71,
+   "file": "71-1.flac"
+  },
+  {
+   "root": 74,
+   "file": "74-1.flac"
+  },
+  {
+   "root": 77,
+   "file": "77-1.flac"
+  },
+  {
+   "root": 80,
+   "file": "80-1.flac"
+  },
+  {
+   "root": 83,
+   "file": "83-1.flac"
+  },
+  {
+   "root": 86,
+   "file": "86-1.flac"
+  },
+  {
+   "root": 89,
+   "file": "89-1.flac"
+  },
+  {
+   "root": 92,
+   "file": "92-1.flac"
+  },
+  {
+   "root": 95,
+   "file": "95-1.flac"
+  },
+  {
+   "root": 98,
+   "file": "98-1.flac"
+  },
+  {
+   "root": 101,
+   "file": "101-1.flac"
+  },
+  {
+   "root": 104,
+   "file": "104-1.flac"
+  },
+  {
+   "root": 107,
+   "file": "107-1.flac"
+  }
+ ]
+}

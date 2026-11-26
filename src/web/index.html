@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>physics pad test</title>
+<style>
+  :root { color-scheme: dark; }
+  body { margin: 0; font: 13px/1.4 -apple-system, "Segoe UI", sans-serif; background: #17181c; color: #e8e8ea; }
+  main { padding: 12px 4px; display: grid; grid-template-columns: repeat(4, 1fr); gap: 14px; }
+  label { display: block; color: #d8f26a; font-weight: 600; margin-bottom: 6px; }
+  input[type=range] { width: 100%; accent-color: #d8f26a; }
+  output { display: block; margin-top: 4px; color: #aaa; font-variant-numeric: tabular-nums; }
+  p { margin: 14px 4px 0; color: #888; }
+</style>
+</head>
+<body>
+<main>
+  <div><label for="level">Level</label><input id="level" type="range" min="0" max="1" step="0.001"><output id="level-v"></output></div>
+  <div><label for="grain">Grain (Nimbus)</label><input id="grain" type="range" min="0" max="1" step="0.001"><output id="grain-v"></output></div>
+  <div><label for="echo">Echo (Delay)</label><input id="echo" type="range" min="0" max="1" step="0.001"><output id="echo-v"></output></div>
+  <div><label for="space">Space (Reverb 2)</label><input id="space" type="range" min="0" max="1" step="0.001"><output id="space-v"></output></div>
+</main>
+<p>Test plugin: Surge and the sampler inside, Surge's effects after both. These sliders are a web page talking to the plugin; the pad's real window comes later.</p>
+<script type="module">
+import * as Juce from "./juce/index.js";
+for (const id of ["level", "grain", "echo", "space"]) {
+  const state = Juce.getSliderState(id);
+  const input = document.getElementById(id);
+  const out = document.getElementById(id + "-v");
+  const show = () => {
+    input.value = state.getNormalisedValue();
+    const v = state.getScaledValue();
+    out.textContent = id === "level" ? v.toFixed(1) + " dB" : Math.round(v * 100) + " %";
+  };
+  state.valueChangedEvent.addListener(show);
+  state.propertiesChangedEvent.addListener(show);
+  input.addEventListener("pointerdown", () => state.sliderDragStarted());
+  input.addEventListener("pointerup", () => state.sliderDragEnded());
+  input.addEventListener("input", () => state.setNormalisedValue(parseFloat(input.value)));
+  show();
+}
+</script>
+</body>
+</html>

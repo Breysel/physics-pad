@@ -1,0 +1,130 @@
+{
+ "id": "vcsl-marimba",
+ "name": "Marimba (VCSL, the one Brumm uses)",
+ "release": 0.3,
+ "gainDb": 0,
+ "detuneCents": 0,
+ "oneShot": true,
+ "samples": [
+  {
+   "root": 29,
+   "file": "29-1.flac",
+   "velLo": 1,
+   "velHi": 79
+  },
+  {
+   "root": 36,
+   "file": "36-1.flac",
+   "velLo": 1,
+   "velHi": 79
+  },
+  {
+   "root": 43,
+   "file": "43-1.flac",
+   "velLo": 1,
+   "velHi": 79
+  },
+  {
+   "root": 47,
+   "file": "47-1.flac",
+   "velLo": 1,
+   "velHi": 79
+  },
+  {
+   "root": 53,
+   "file": "53-1.flac",
+   "velLo": 1,
+   "velHi": 79
+  },
+  {
+   "root": 60,
+   "file": "60-1.flac",
+   "velLo": 1,
+   "velHi": 79
+  },
+  {
+   "root": 67,
+   "file": "67-1.flac",
+   "velLo": 1,
+   "velHi": 79
+  },
+  {
+   "root": 71,
+   "file": "71-1.flac",
+   "velLo": 1,
+   "velHi": 79
+  },
+  {
+   "root": 77,
+   "file": "77-1.flac",
+   "velLo": 1,
+   "velHi": 79
+  },
+  {
+   "root": 84,
+   "file": "84-1.flac",
+   "velLo": 1,
+   "velHi": 79
+  },
+  {
+   "root": 29,
+   "file": "29-80.flac",
+   "velLo": 80,
+   "velHi": 127
+  },
+  {
+   "root": 36,
+   "file": "36-80.flac",
+   "velLo": 80,
+   "velHi": 127
+  },
+  {
+   "root": 43,
+   "file": "43-80.flac",
+   "velLo": 80,
+   "velHi": 127
+  },
+  {
+   "root": 47,
+   "file": "47-80.flac",
+   "velLo": 80,
+   "velHi": 127
+  },
+  {
+   "root": 53,
+   "file": "53-80.flac",
+   "velLo": 80,
+   "velHi": 127
+  },
+  {
+   "root": 60,
+   "file": "60-80.flac",
+   "velLo": 80,
+   "velHi": 127
+  },
+  {
+   "root": 67,
+   "file": "67-80.flac",
+   "velLo": 80,
+   "velHi": 127
+  },
+  {
+   "root": 71,
+   "file": "71-80.flac",
+   "velLo": 80,
+   "velHi": 127
+  },
+  {
+   "root": 77,
+   "file": "77-80.flac",
+   "velLo": 80,
+   "velHi": 127
+  },
+  {
+   "root": 84,
+   "file": "84-80.flac",
+   "velLo": 80,
+   "velHi": 127
+  }
+ ]
+}

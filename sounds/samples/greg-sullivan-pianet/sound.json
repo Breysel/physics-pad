@@ -1,0 +1,276 @@
+{
+ "id": "greg-sullivan-pianet",
+ "name": "Hohner Pianet T",
+ "release": 0.25,
+ "gainDb": 0,
+ "detuneCents": 0,
+ "oneShot": false,
+ "samples": [
+  {
+   "root": 29,
+   "file": "29-1.flac",
+   "velLo": 1,
+   "velHi": 79,
+   "loopStart": 110250,
+   "loopEnd": 132300
+  },
+  {
+   "root": 33,
+   "file": "33-1.flac",
+   "velLo": 1,
+   "velHi": 79,
+   "cents": 5.0,
+   "loopStart": 110250,
+   "loopEnd": 132300
+  },
+  {
+   "root": 37,
+   "file": "37-1.flac",
+   "velLo": 1,
+   "velHi": 79,
+   "loopStart": 110250,
+   "loopEnd": 132300
+  },
+  {
+   "root": 41,
+   "file": "41-1.flac",
+   "velLo": 1,
+   "velHi": 79,
+   "cents": 3.0,
+   "loopStart": 110250,
+   "loopEnd": 132300
+  },
+  {
+   "root": 45,
+   "file": "45-1.flac",
+   "velLo": 1,
+   "velHi": 79,
+   "loopStart": 110250,
+   "loopEnd": 132300
+  },
+  {
+   "root": 49,
+   "file": "49-1.flac",
+   "velLo": 1,
+   "velHi": 79,
+   "cents": 2.0,
+   "loopStart": 110250,
+   "loopEnd": 132300
+  },
+  {
+   "root": 52,
+   "file": "52-1.flac",
+   "velLo": 1,
+   "velHi": 79,
+   "loopStart": 110250,
+   "loopEnd": 132300
+  },
+  {
+   "root": 57,
+   "file": "57-1.flac",
+   "velLo": 1,
+   "velHi": 79,
+   "loopStart": 110250,
+   "loopEnd": 132300
+  },
+  {
+   "root": 61,
+   "file": "61-1.flac",
+   "velLo": 1,
+   "velHi": 79,
+   "loopStart": 110250,
+   "loopEnd": 132300
+  },
+  {
+   "root": 65,
+   "file": "65-1.flac",
+   "velLo": 1,
+   "velHi": 79,
+   "cents": 3.0,
+   "loopStart": 110250,
+   "loopEnd": 132300
+  },
+  {
+   "root": 69,
+   "file": "69-1.flac",
+   "velLo": 1,
+   "velHi": 79,
+   "cents": 1.0,
+   "loopStart": 110250,
+   "loopEnd": 132300
+  },
+  {
+   "root": 73,
+   "file": "73-1.flac",
+   "velLo": 1,
+   "velHi": 79,
+   "loopStart": 110250,
+   "loopEnd": 132300
+  },
+  {
+   "root": 77,
+   "file": "77-1.flac",
+   "velLo": 1,
+   "velHi": 79,
+   "loopStart": 110250,
+   "loopEnd": 132300
+  },
+  {
+   "root": 81,
+   "file": "81-1.flac",
+   "velLo": 1,
+   "velHi": 79,
+   "cents": 2.0,
+   "loopStart": 110250,
+   "loopEnd": 132300
+  },
+  {
+   "root": 85,
+   "file": "85-1.flac",
+   "velLo": 1,
+   "velHi": 79,
+   "cents": 4.0,
+   "loopStart": 110250,
+   "loopEnd": 132300
+  },
+  {
+   "root": 88,
+   "file": "88-1.flac",
+   "velLo": 1,
+   "velHi": 79
+  },
+  {
+   "root": 29,
+   "file": "29-80.flac",
+   "velLo": 80,
+   "velHi": 127,
+   "loopStart": 110250,
+   "loopEnd": 132300
+  },
+  {
+   "root": 33,
+   "file": "33-80.flac",
+   "velLo": 80,
+   "velHi": 127,
+   "cents": 5.0,
+   "loopStart": 110250,
+   "loopEnd": 132300
+  },
+  {
+   "root": 37,
+   "file": "37-80.flac",
+   "velLo": 80,
+   "velHi": 127,
+   "loopStart": 110250,
+   "loopEnd": 132300
+  },
+  {
+   "root": 41,
+   "file": "41-80.flac",
+   "velLo": 80,
+   "velHi": 127,
+   "cents": 1.0,
+   "loopStart": 110250,
+   "loopEnd": 132300
+  },
+  {
+   "root": 45,
+   "file": "45-80.flac",
+   "velLo": 80,
+   "velHi": 127,
+   "loopStart": 110250,
+   "loopEnd": 132300
+  },
+  {
+   "root": 49,
+   "file": "49-80.flac",
+   "velLo": 80,
+   "velHi": 127,
+   "loopStart": 110250,
+   "loopEnd": 132300
+  },
+  {
+   "root": 53,
+   "file": "53-80.flac",
+   "velLo": 80,
+   "velHi": 127,
+   "cents": 3.0,
+   "loopStart": 110250,
+   "loopEnd": 132300
+  },
+  {
+   "root": 57,
+   "file": "57-80.flac",
+   "velLo": 80,
+   "velHi": 127,
+   "loopStart": 110250,
+   "loopEnd": 132300
+  },
+  {
+   "root": 61,
+   "file": "61-80.flac",
+   "velLo": 80,
+   "velHi": 127,
+   "loopStart": 110250,
+   "loopEnd": 132300
+  },
+  {
+   "root": 65,
+   "file": "65-80.flac",
+   "velLo": 80,
+   "velHi": 127,
+   "cents": 3.0,
+   "loopStart": 110250,
+   "loopEnd": 132300
+  },
+  {
+   "root": 69,
+   "file": "69-80.flac",
+   "velLo": 80,
+   "velHi": 127,
+   "cents": 1.0,
+   "loopStart": 110250,
+   "loopEnd": 132300
+  },
+  {
+   "root": 73,
+   "file": "73-80.flac",
+   "velLo": 80,
+   "velHi": 127,
+   "loopStart": 110250,
+   "loopEnd": 132300
+  },
+  {
+   "root": 77,
+   "file": "77-80.flac",
+   "velLo": 80,
+   "velHi": 127,
+   "loopStart": 110250,
+   "loopEnd": 132300
+  },
+  {
+   "root": 81,
+   "file": "81-80.flac",
+   "velLo": 80,
+   "velHi": 127,
+   "cents": 2.0,
+   "loopStart": 110250,
+   "loopEnd": 132300
+  },
+  {
+   "root": 85,
+   "file": "85-80.flac",
+   "velLo": 80,
+   "velHi": 127,
+   "cents": 4.0,
+   "loopStart": 110250,
+   "loopEnd": 132300
+  },
+  {
+   "root": 88,
+   "file": "88-80.flac",
+   "velLo": 80,
+   "velHi": 127
+  }
+ ]
+}

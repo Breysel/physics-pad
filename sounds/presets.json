@@ -1,0 +1,577 @@
+{
+ "presets": [
+  {
+   "id": "vcsl-marimba",
+   "name": "Marimba (VCSL)",
+   "kind": "plucks",
+   "engine": "sampler",
+   "sound": "samples/vcsl-marimba",
+   "credit": "Versilian Studios (VCSL)",
+   "licence": "CC0 1.0"
+  },
+  {
+   "id": "ours-glass-short-middle",
+   "name": "Glass pluck, short, middle",
+   "kind": "plucks",
+   "engine": "surge",
+   "patch": "patches_factory/Physics Pad/Glass pluck, short, middle.fxp",
+   "transpose": -12,
+   "credit": "Breysel, made in Surge XT",
+   "licence": "GPL-3, with the pad"
+  },
+  {
+   "id": "ours-glass-long-low",
+   "name": "Glass pluck, long, low",
+   "kind": "plucks",
+   "engine": "surge",
+   "patch": "patches_factory/Physics Pad/Glass pluck, long, low.fxp",
+   "transpose": -24,
+   "credit": "Breysel, made in Surge XT",
+   "licence": "GPL-3, with the pad"
+  },
+  {
+   "id": "ours-fm-bell-short-middle",
+   "name": "FM bell pluck, short, middle",
+   "kind": "plucks",
+   "engine": "surge",
+   "patch": "patches_factory/Physics Pad/FM bell pluck, short, middle.fxp",
+   "transpose": -12,
+   "credit": "Breysel, made in Surge XT",
+   "licence": "GPL-3, with the pad"
+  },
+  {
+   "id": "ours-wide-saw-short-middle",
+   "name": "Wide saw pluck, short, middle",
+   "kind": "plucks",
+   "engine": "surge",
+   "patch": "patches_factory/Physics Pad/Wide saw pluck, short, middle.fxp",
+   "transpose": -12,
+   "credit": "Breysel, made in Surge XT",
+   "licence": "GPL-3, with the pad"
+  },
+  {
+   "id": "ours-square-short-middle",
+   "name": "Square pluck, short, middle",
+   "kind": "plucks",
+   "engine": "surge",
+   "patch": "patches_factory/Physics Pad/Square pluck, short, middle.fxp",
+   "transpose": -12,
+   "credit": "Breysel, made in Surge XT",
+   "licence": "GPL-3, with the pad"
+  },
+  {
+   "id": "ours-sync-short-middle",
+   "name": "Sync pluck, short, middle",
+   "kind": "plucks",
+   "engine": "surge",
+   "patch": "patches_factory/Physics Pad/Sync pluck, short, middle.fxp",
+   "transpose": -12,
+   "credit": "Breysel, made in Surge XT",
+   "licence": "GPL-3, with the pad"
+  },
+  {
+   "id": "surge-plucks-blekinge",
+   "name": "Blekinge",
+   "kind": "plucks",
+   "engine": "surge",
+   "patch": "patches_factory/Plucks/Blekinge.fxp",
+   "credit": "the Surge Synth Team and its patch designers",
+   "licence": "GPL-3 (Surge XT's factory patches)"
+  },
+  {
+   "id": "vcsl-hand-bells",
+   "name": "Hand Bells, Nepalese",
+   "kind": "plucks",
+   "engine": "sampler",
+   "sound": "samples/vcsl-hand-bells",
+   "credit": "Versilian Studios (VCSL)",
+   "licence": "CC0 1.0"
+  },
+  {
+   "id": "vcsl-balafon-soft",
+   "name": "Balafon, soft mallet",
+   "kind": "plucks",
+   "engine": "sampler",
+   "sound": "samples/vcsl-balafon-soft",
+   "credit": "Versilian Studios (VCSL)",
+   "licence": "CC0 1.0"
+  },
+  {
+   "id": "greg-sullivan-wurlitzer",
+   "name": "Wurlitzer EP200",
+   "kind": "keys",
+   "engine": "sampler",
+   "sound": "samples/greg-sullivan-wurlitzer",
+   "credit": "Greg Sullivan; SFZ mapping by kinwie",
+   "licence": "CC BY 3.0"
+  },
+  {
+   "id": "greg-sullivan-cp80",
+   "name": "Yamaha CP80",
+   "kind": "keys",
+   "engine": "sampler",
+   "sound": "samples/greg-sullivan-cp80",
+   "credit": "Greg Sullivan; SFZ mapping by kinwie",
+   "licence": "CC BY 3.0"
+  },
+  {
+   "id": "surge-plucks-lo-fi-pluck",
+   "name": "Lo-Fi Pluck",
+   "kind": "plucks",
+   "engine": "surge",
+   "patch": "patches_factory/Plucks/Lo-Fi Pluck.fxp",
+   "credit": "the Surge Synth Team and its patch designers",
+   "licence": "GPL-3 (Surge XT's factory patches)"
+  },
+  {
+   "id": "surge-plucks-mollusk",
+   "name": "Mollusk",
+   "kind": "plucks",
+   "engine": "surge",
+   "patch": "patches_factory/Plucks/Mollusk.fxp",
+   "credit": "the Surge Synth Team and its patch designers",
+   "licence": "GPL-3 (Surge XT's factory patches)"
+  },
+  {
+   "id": "vcsl-harpsichord-flemish-4ft",
+   "name": "Harpsichord, Flemish 4'",
+   "kind": "keys",
+   "engine": "sampler",
+   "sound": "samples/vcsl-harpsichord-flemish-4ft",
+   "credit": "Versilian Studios (VCSL)",
+   "licence": "CC0 1.0"
+  },
+  {
+   "id": "surge-plucks-asymmetry",
+   "name": "Asymmetry",
+   "kind": "plucks",
+   "engine": "surge",
+   "patch": "patches_factory/Plucks/Asymmetry.fxp",
+   "credit": "the Surge Synth Team and its patch designers",
+   "licence": "GPL-3 (Surge XT's factory patches)"
+  },
+  {
+   "id": "surge-plucks-that-comb-magic",
+   "name": "That Comb Magic",
+   "kind": "plucks",
+   "engine": "surge",
+   "patch": "patches_factory/Plucks/That Comb Magic.fxp",
+   "credit": "the Surge Synth Team and its patch designers",
+   "licence": "GPL-3 (Surge XT's factory patches)"
+  },
+  {
+   "id": "surge-plucks-soft-sync-saw",
+   "name": "Soft Sync Saw",
+   "kind": "plucks",
+   "engine": "surge",
+   "patch": "patches_factory/Plucks/Soft Sync Saw.fxp",
+   "credit": "the Surge Synth Team and its patch designers",
+   "licence": "GPL-3 (Surge XT's factory patches)"
+  },
+  {
+   "id": "surge-plucks-comb-pluck",
+   "name": "Comb Pluck",
+   "kind": "plucks",
+   "engine": "surge",
+   "patch": "patches_factory/Plucks/Comb Pluck.fxp",
+   "credit": "the Surge Synth Team and its patch designers",
+   "licence": "GPL-3 (Surge XT's factory patches)"
+  },
+  {
+   "id": "surge-plucks-half-fm",
+   "name": "Half FM",
+   "kind": "plucks",
+   "engine": "surge",
+   "patch": "patches_factory/Plucks/Half FM.fxp",
+   "credit": "the Surge Synth Team and its patch designers",
+   "licence": "GPL-3 (Surge XT's factory patches)"
+  },
+  {
+   "id": "surge-plucks-norrland",
+   "name": "Norrland",
+   "kind": "plucks",
+   "engine": "surge",
+   "patch": "patches_factory/Plucks/Norrland.fxp",
+   "credit": "the Surge Synth Team and its patch designers",
+   "licence": "GPL-3 (Surge XT's factory patches)"
+  },
+  {
+   "id": "surge-plucks-pulsii",
+   "name": "Pulsii",
+   "kind": "plucks",
+   "engine": "surge",
+   "patch": "patches_factory/Plucks/Pulsii.fxp",
+   "credit": "the Surge Synth Team and its patch designers",
+   "licence": "GPL-3 (Surge XT's factory patches)"
+  },
+  {
+   "id": "surge-plucks-reverend-b",
+   "name": "Reverend B",
+   "kind": "plucks",
+   "engine": "surge",
+   "patch": "patches_factory/Plucks/Reverend B.fxp",
+   "credit": "the Surge Synth Team and its patch designers",
+   "licence": "GPL-3 (Surge XT's factory patches)"
+  },
+  {
+   "id": "surge-plucks-trancy",
+   "name": "Trancy",
+   "kind": "plucks",
+   "engine": "surge",
+   "patch": "patches_factory/Plucks/Trancy.fxp",
+   "credit": "the Surge Synth Team and its patch designers",
+   "licence": "GPL-3 (Surge XT's factory patches)"
+  },
+  {
+   "id": "surge-plucks-wire",
+   "name": "Wire",
+   "kind": "plucks",
+   "engine": "surge",
+   "patch": "patches_factory/Plucks/Wire.fxp",
+   "credit": "the Surge Synth Team and its patch designers",
+   "licence": "GPL-3 (Surge XT's factory patches)"
+  },
+  {
+   "id": "iowa-bells",
+   "name": "Orchestral bells",
+   "kind": "plucks",
+   "engine": "sampler",
+   "sound": "samples/iowa-bells",
+   "credit": "University of Iowa Electronic Music Studios (Lawrence Fritts)",
+   "licence": "No formal licence"
+  },
+  {
+   "id": "helm-coa-pluck-digital-string-2",
+   "name": "COA Pluck Digital String 2",
+   "kind": "keys",
+   "engine": "sampler",
+   "sound": "samples/helm-coa-pluck-digital-string-2",
+   "credit": "Cris Owl Alvarez",
+   "licence": "CC BY 4.0"
+  },
+  {
+   "id": "surge-plucks-clean",
+   "name": "Clean",
+   "kind": "plucks",
+   "engine": "surge",
+   "patch": "patches_factory/Plucks/Clean.fxp",
+   "credit": "the Surge Synth Team and its patch designers",
+   "licence": "GPL-3 (Surge XT's factory patches)"
+  },
+  {
+   "id": "surge-plucks-icebreaker",
+   "name": "Icebreaker",
+   "kind": "plucks",
+   "engine": "surge",
+   "patch": "patches_factory/Plucks/Icebreaker.fxp",
+   "credit": "the Surge Synth Team and its patch designers",
+   "licence": "GPL-3 (Surge XT's factory patches)"
+  },
+  {
+   "id": "surge-plucks-nice-pluck-1",
+   "name": "Nice Pluck 1",
+   "kind": "plucks",
+   "engine": "surge",
+   "patch": "patches_factory/Plucks/Nice Pluck 1.fxp",
+   "credit": "the Surge Synth Team and its patch designers",
+   "licence": "GPL-3 (Surge XT's factory patches)"
+  },
+  {
+   "id": "surge-plucks-saw-pluck",
+   "name": "Saw Pluck",
+   "kind": "plucks",
+   "engine": "surge",
+   "patch": "patches_factory/Plucks/Saw Pluck.fxp",
+   "credit": "the Surge Synth Team and its patch designers",
+   "licence": "GPL-3 (Surge XT's factory patches)"
+  },
+  {
+   "id": "greg-sullivan-pianet",
+   "name": "Hohner Pianet T",
+   "kind": "keys",
+   "engine": "sampler",
+   "sound": "samples/greg-sullivan-pianet",
+   "credit": "Greg Sullivan; SFZ mapping by kinwie",
+   "licence": "CC BY 3.0"
+  },
+  {
+   "id": "surge-plucks-belle",
+   "name": "Belle",
+   "kind": "plucks",
+   "engine": "surge",
+   "patch": "patches_factory/Plucks/Belle.fxp",
+   "credit": "the Surge Synth Team and its patch designers",
+   "licence": "GPL-3 (Surge XT's factory patches)"
+  },
+  {
+   "id": "surge-plucks-bell-2",
+   "name": "Bell 2",
+   "kind": "plucks",
+   "engine": "surge",
+   "patch": "patches_factory/Plucks/Bell 2.fxp",
+   "credit": "the Surge Synth Team and its patch designers",
+   "licence": "GPL-3 (Surge XT's factory patches)"
+  },
+  {
+   "id": "surge-plucks-convex",
+   "name": "Convex",
+   "kind": "plucks",
+   "engine": "surge",
+   "patch": "patches_factory/Plucks/Convex.fxp",
+   "credit": "the Surge Synth Team and its patch designers",
+   "licence": "GPL-3 (Surge XT's factory patches)"
+  },
+  {
+   "id": "surge-plucks-delay-dancer",
+   "name": "Delay Dancer",
+   "kind": "plucks",
+   "engine": "surge",
+   "patch": "patches_factory/Plucks/Delay Dancer.fxp",
+   "credit": "the Surge Synth Team and its patch designers",
+   "licence": "GPL-3 (Surge XT's factory patches)"
+  },
+  {
+   "id": "surge-plucks-delay-pops-1",
+   "name": "Delay Pops 1",
+   "kind": "plucks",
+   "engine": "surge",
+   "patch": "patches_factory/Plucks/Delay Pops 1.fxp",
+   "credit": "the Surge Synth Team and its patch designers",
+   "licence": "GPL-3 (Surge XT's factory patches)"
+  },
+  {
+   "id": "surge-plucks-fantasy-bell",
+   "name": "Fantasy Bell",
+   "kind": "plucks",
+   "engine": "surge",
+   "patch": "patches_factory/Plucks/Fantasy Bell.fxp",
+   "credit": "the Surge Synth Team and its patch designers",
+   "licence": "GPL-3 (Surge XT's factory patches)"
+  },
+  {
+   "id": "surge-plucks-sinus-verby-pops",
+   "name": "Sinus Verby Pops",
+   "kind": "plucks",
+   "engine": "surge",
+   "patch": "patches_factory/Plucks/Sinus Verby Pops.fxp",
+   "credit": "the Surge Synth Team and its patch designers",
+   "licence": "GPL-3 (Surge XT's factory patches)"
+  },
+  {
+   "id": "surge-plucks-woody",
+   "name": "Woody",
+   "kind": "plucks",
+   "engine": "surge",
+   "patch": "patches_factory/Plucks/Woody.fxp",
+   "credit": "the Surge Synth Team and its patch designers",
+   "licence": "GPL-3 (Surge XT's factory patches)"
+  },
+  {
+   "id": "surge-plucks-80s-gliss",
+   "name": "80s Gliss",
+   "kind": "plucks",
+   "engine": "surge",
+   "patch": "patches_factory/Plucks/80s Gliss.fxp",
+   "credit": "the Surge Synth Team and its patch designers",
+   "licence": "GPL-3 (Surge XT's factory patches)"
+  },
+  {
+   "id": "surge-plucks-gliss-pluck",
+   "name": "Gliss Pluck",
+   "kind": "plucks",
+   "engine": "surge",
+   "patch": "patches_factory/Plucks/Gliss Pluck.fxp",
+   "credit": "the Surge Synth Team and its patch designers",
+   "licence": "GPL-3 (Surge XT's factory patches)"
+  },
+  {
+   "id": "iowa-marimba",
+   "name": "Marimba",
+   "kind": "plucks",
+   "engine": "sampler",
+   "sound": "samples/iowa-marimba",
+   "credit": "University of Iowa Electronic Music Studios (Lawrence Fritts)",
+   "licence": "No formal licence"
+  },
+  {
+   "id": "surge-plucks-square-blinks",
+   "name": "Square Blinks",
+   "kind": "plucks",
+   "engine": "surge",
+   "patch": "patches_factory/Plucks/Square Blinks.fxp",
+   "credit": "the Surge Synth Team and its patch designers",
+   "licence": "GPL-3 (Surge XT's factory patches)"
+  },
+  {
+   "id": "surge-plucks-delay-pops-2",
+   "name": "Delay Pops 2",
+   "kind": "plucks",
+   "engine": "surge",
+   "patch": "patches_factory/Plucks/Delay Pops 2.fxp",
+   "credit": "the Surge Synth Team and its patch designers",
+   "licence": "GPL-3 (Surge XT's factory patches)"
+  },
+  {
+   "id": "surge-plucks-delay-pops-3",
+   "name": "Delay Pops 3",
+   "kind": "plucks",
+   "engine": "surge",
+   "patch": "patches_factory/Plucks/Delay Pops 3.fxp",
+   "credit": "the Surge Synth Team and its patch designers",
+   "licence": "GPL-3 (Surge XT's factory patches)"
+  },
+  {
+   "id": "surge-plucks-delay-pops-4",
+   "name": "Delay Pops 4",
+   "kind": "plucks",
+   "engine": "surge",
+   "patch": "patches_factory/Plucks/Delay Pops 4.fxp",
+   "credit": "the Surge Synth Team and its patch designers",
+   "licence": "GPL-3 (Surge XT's factory patches)"
+  },
+  {
+   "id": "surge-plucks-delay-pops-5",
+   "name": "Delay Pops 5",
+   "kind": "plucks",
+   "engine": "surge",
+   "patch": "patches_factory/Plucks/Delay Pops 5.fxp",
+   "credit": "the Surge Synth Team and its patch designers",
+   "licence": "GPL-3 (Surge XT's factory patches)"
+  },
+  {
+   "id": "surge-plucks-fm-pluck",
+   "name": "FM Pluck",
+   "kind": "plucks",
+   "engine": "surge",
+   "patch": "patches_factory/Plucks/FM Pluck.fxp",
+   "credit": "the Surge Synth Team and its patch designers",
+   "licence": "GPL-3 (Surge XT's factory patches)"
+  },
+  {
+   "id": "surge-plucks-fm-poops",
+   "name": "FM Poops",
+   "kind": "plucks",
+   "engine": "surge",
+   "patch": "patches_factory/Plucks/FM Poops.fxp",
+   "credit": "the Surge Synth Team and its patch designers",
+   "licence": "GPL-3 (Surge XT's factory patches)"
+  },
+  {
+   "id": "surge-plucks-lil-exploders",
+   "name": "Lil' Exploders",
+   "kind": "plucks",
+   "engine": "surge",
+   "patch": "patches_factory/Plucks/Lil' Exploders.fxp",
+   "credit": "the Surge Synth Team and its patch designers",
+   "licence": "GPL-3 (Surge XT's factory patches)"
+  },
+  {
+   "id": "surge-plucks-man-machine",
+   "name": "Man Machine",
+   "kind": "plucks",
+   "engine": "surge",
+   "patch": "patches_factory/Plucks/Man Machine.fxp",
+   "credit": "the Surge Synth Team and its patch designers",
+   "licence": "GPL-3 (Surge XT's factory patches)"
+  },
+  {
+   "id": "surge-plucks-nice-pluck-4",
+   "name": "Nice Pluck 4",
+   "kind": "plucks",
+   "engine": "surge",
+   "patch": "patches_factory/Plucks/Nice Pluck 4.fxp",
+   "credit": "the Surge Synth Team and its patch designers",
+   "licence": "GPL-3 (Surge XT's factory patches)"
+  },
+  {
+   "id": "surge-plucks-nice-pluck-5",
+   "name": "Nice Pluck 5",
+   "kind": "plucks",
+   "engine": "surge",
+   "patch": "patches_factory/Plucks/Nice Pluck 5.fxp",
+   "credit": "the Surge Synth Team and its patch designers",
+   "licence": "GPL-3 (Surge XT's factory patches)"
+  },
+  {
+   "id": "surge-plucks-pie",
+   "name": "Pie",
+   "kind": "plucks",
+   "engine": "surge",
+   "patch": "patches_factory/Plucks/Pie.fxp",
+   "credit": "the Surge Synth Team and its patch designers",
+   "licence": "GPL-3 (Surge XT's factory patches)"
+  },
+  {
+   "id": "surge-plucks-simple-waveguide",
+   "name": "Simple Waveguide",
+   "kind": "plucks",
+   "engine": "surge",
+   "patch": "patches_factory/Plucks/Simple Waveguide.fxp",
+   "credit": "the Surge Synth Team and its patch designers",
+   "licence": "GPL-3 (Surge XT's factory patches)"
+  },
+  {
+   "id": "vcsl-hand-chimes",
+   "name": "Hand Chimes",
+   "kind": "plucks",
+   "engine": "sampler",
+   "sound": "samples/vcsl-hand-chimes",
+   "credit": "Versilian Studios (VCSL)",
+   "licence": "CC0 1.0"
+  },
+  {
+   "id": "iowa-xylophone",
+   "name": "Xylophone",
+   "kind": "plucks",
+   "engine": "sampler",
+   "sound": "samples/iowa-xylophone",
+   "credit": "University of Iowa Electronic Music Studios (Lawrence Fritts)",
+   "licence": "No formal licence"
+  },
+  {
+   "id": "surge-plucks-friendly",
+   "name": "Friendly",
+   "kind": "plucks",
+   "engine": "surge",
+   "patch": "patches_factory/Plucks/Friendly.fxp",
+   "credit": "the Surge Synth Team and its patch designers",
+   "licence": "GPL-3 (Surge XT's factory patches)"
+  },
+  {
+   "id": "surge-plucks-frog",
+   "name": "Frog",
+   "kind": "plucks",
+   "engine": "surge",
+   "patch": "patches_factory/Plucks/Frog.fxp",
+   "credit": "the Surge Synth Team and its patch designers",
+   "licence": "GPL-3 (Surge XT's factory patches)"
+  },
+  {
+   "id": "surge-plucks-guitar",
+   "name": "Guitar",
+   "kind": "plucks",
+   "engine": "surge",
+   "patch": "patches_factory/Plucks/Guitar.fxp",
+   "credit": "the Surge Synth Team and its patch designers",
+   "licence": "GPL-3 (Surge XT's factory patches)"
+  },
+  {
+   "id": "surge-plucks-square-pop",
+   "name": "Square Pop",
+   "kind": "plucks",
+   "engine": "surge",
+   "patch": "patches_factory/Plucks/Square Pop.fxp",
+   "credit": "the Surge Synth Team and its patch designers",
+   "licence": "GPL-3 (Surge XT's factory patches)"
+  },
+  {
+   "id": "iowa-crotales",
+   "name": "Crotales",
+   "kind": "plucks",
+   "engine": "sampler",
+   "sound": "samples/iowa-crotales",
+   "credit": "University of Iowa Electronic Music Studios (Lawrence Fritts)",
+   "licence": "No formal licence"
+  }
+ ]
+}

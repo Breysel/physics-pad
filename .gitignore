@@ -1,0 +1,6 @@
+build/
+build-*/
+.configure.log
+.build-*.log
+*.pkg
+.DS_Store

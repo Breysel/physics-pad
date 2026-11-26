@@ -1,0 +1,22 @@
+{
+ "id": "vcsl-hand-bells",
+ "name": "Hand Bells, Nepalese",
+ "release": 0.3,
+ "gainDb": 0,
+ "detuneCents": 0,
+ "oneShot": true,
+ "samples": [
+  {
+   "root": 85,
+   "file": "85-1.flac"
+  },
+  {
+   "root": 95,
+   "file": "95-1.flac"
+  },
+  {
+   "root": 100,
+   "file": "100-1.flac"
+  }
+ ]
+}

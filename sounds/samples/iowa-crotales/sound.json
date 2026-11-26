@@ -1,0 +1,46 @@
+{
+ "id": "iowa-crotales",
+ "name": "Crotales",
+ "release": 0.3,
+ "gainDb": 0,
+ "detuneCents": 0,
+ "oneShot": true,
+ "samples": [
+  {
+   "root": 84,
+   "file": "84-1.flac"
+  },
+  {
+   "root": 87,
+   "file": "87-1.flac"
+  },
+  {
+   "root": 90,
+   "file": "90-1.flac"
+  },
+  {
+   "root": 93,
+   "file": "93-1.flac"
+  },
+  {
+   "root": 96,
+   "file": "96-1.flac"
+  },
+  {
+   "root": 99,
+   "file": "99-1.flac"
+  },
+  {
+   "root": 102,
+   "file": "102-1.flac"
+  },
+  {
+   "root": 105,
+   "file": "105-1.flac"
+  },
+  {
+   "root": 108,
+   "file": "108-1.flac"
+  }
+ ]
+}

@@ -1,0 +1,113 @@
+{
+ "id": "vcsl-harpsichord-flemish-4ft",
+ "name": "Harpsichord, Flemish 4'",
+ "release": 0.25,
+ "gainDb": 0,
+ "detuneCents": 0,
+ "oneShot": false,
+ "samples": [
+  {
+   "root": 30,
+   "file": "30-1.flac",
+   "gainDb": -0.25,
+   "loopStart": 110250,
+   "loopEnd": 132300
+  },
+  {
+   "root": 34,
+   "file": "34-1.flac",
+   "gainDb": 2.0,
+   "loopStart": 110250,
+   "loopEnd": 132300
+  },
+  {
+   "root": 37,
+   "file": "37-1.flac",
+   "gainDb": -0.45,
+   "loopStart": 110250,
+   "loopEnd": 132300
+  },
+  {
+   "root": 40,
+   "file": "40-1.flac",
+   "gainDb": -1.3,
+   "loopStart": 110250,
+   "loopEnd": 132300
+  },
+  {
+   "root": 44,
+   "file": "44-1.flac",
+   "gainDb": 1.15,
+   "loopStart": 110250,
+   "loopEnd": 132300
+  },
+  {
+   "root": 49,
+   "file": "49-1.flac",
+   "gainDb": 1.04,
+   "loopStart": 110250,
+   "loopEnd": 132300
+  },
+  {
+   "root": 52,
+   "file": "52-1.flac",
+   "gainDb": -1.21,
+   "loopStart": 110250,
+   "loopEnd": 132300
+  },
+  {
+   "root": 56,
+   "file": "56-1.flac",
+   "gainDb": 2.32,
+   "loopStart": 110250,
+   "loopEnd": 132300
+  },
+  {
+   "root": 61,
+   "file": "61-1.flac",
+   "gainDb": 2.78,
+   "loopStart": 110250,
+   "loopEnd": 132300
+  },
+  {
+   "root": 64,
+   "file": "64-1.flac",
+   "gainDb": 1.59,
+   "loopStart": 110250,
+   "loopEnd": 132300
+  },
+  {
+   "root": 68,
+   "file": "68-1.flac",
+   "gainDb": 2.44,
+   "loopStart": 110250,
+   "loopEnd": 132300
+  },
+  {
+   "root": 72,
+   "file": "72-1.flac",
+   "gainDb": 2.75,
+   "loopStart": 110250,
+   "loopEnd": 132300
+  },
+  {
+   "root": 76,
+   "file": "76-1.flac",
+   "gainDb": -2.93,
+   "loopStart": 110250,
+   "loopEnd": 132300
+  },
+  {
+   "root": 80,
+   "file": "80-1.flac",
+   "gainDb": 0.62,
+   "loopStart": 110250,
+   "loopEnd": 132300
+  },
+  {
+   "root": 84,
+   "file": "84-1.flac",
+   "gainDb": 3.18
+  }
+ ]
+}
