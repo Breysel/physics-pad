@@ -15,8 +15,12 @@ else
 fi
 generator=()
 command -v ninja >/dev/null && generator=(-G Ninja)
-cmake -S "$surge" -B "$build" "${generator[@]}" -DCMAKE_BUILD_TYPE=Release \
+# Surge's macOS build ties its CLI to the standalone target, so the standalone stays defined there
+# (only the pad's targets are built either way).
+standalone=()
+[ "$(uname)" = Darwin ] || standalone=(-DSURGE_SKIP_STANDALONE=ON)
+cmake -S "$surge" -B "$build" ${generator[@]+"${generator[@]}"} -DCMAKE_BUILD_TYPE=Release \
   -DCMAKE_PROJECT_Surge_INCLUDE="$root/cmake/pad-hook.cmake" \
-  -DSURGE_BUILD_CLAP=OFF -DSURGE_SKIP_STANDALONE=ON \
+  -DSURGE_BUILD_CLAP=OFF ${standalone[@]+"${standalone[@]}"} \
   -DSURGE_COPY_TO_PRODUCTS=OFF -DENABLE_LTO=OFF "$@"
 cmake --build "$build" --target physics-pad_All pad-tests --parallel
