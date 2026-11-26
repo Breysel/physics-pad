@@ -45,7 +45,9 @@ jobs:
           ccache -s | tail -5
 
       - name: Tests (with windows)
-        run: build/pad-tests --gui | tee pad-tests.txt
+        run: |
+          set -o pipefail
+          build/pad-tests --gui | tee pad-tests.txt
 
       - name: Size
         run: |

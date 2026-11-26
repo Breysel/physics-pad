@@ -16,6 +16,10 @@
 #include <juce_audio_processors/juce_audio_processors.h>
 #include <juce_gui_basics/juce_gui_basics.h>
 
+#if JUCE_MAC
+#include <CoreFoundation/CoreFoundation.h>
+#endif
+
 #include <atomic>
 #include <chrono>
 #include <cmath>
@@ -284,7 +288,16 @@ struct EditorTest : juce::Timer
     std::atomic<bool> stop{false};
     std::atomic<int> changes{0};
     int step = 0, cycles = 0;
+    std::atomic<bool> finished{false};
     static constexpr int target = 50;
+
+    ~EditorTest() override
+    {
+        stopTimer();
+        stop = true;
+        if (audio.joinable())
+            audio.join();
+    }
 
     void begin()
     {
@@ -370,6 +383,7 @@ struct EditorTest : juce::Timer
             check(pad->synthWindowOpen(), "Surge's window opens");
             pad.reset(); // the plugin deleted with Surge's window open
             check(true, "deleting the pad with Surge's window open leaves nothing behind");
+            finished = true;
             juce::MessageManager::getInstance()->stopDispatchLoop();
         }
     }
@@ -431,7 +445,15 @@ int main(int argc, char **argv)
     {
         EditorTest t;
         t.begin();
+#if JUCE_MAC
+        // JUCE built as a plugin doesn't run its own loop on a Mac (the host does): turn the run loop here
+        const auto until = std::chrono::steady_clock::now() + std::chrono::minutes(5);
+        while (!t.finished && std::chrono::steady_clock::now() < until)
+            CFRunLoopRunInMode(kCFRunLoopDefaultMode, 0.01, true);
+#else
         juce::MessageManager::getInstance()->runDispatchLoop();
+#endif
+        check(t.finished, "the window checks ran to the end");
     }
     else
         std::printf("      (window checks skipped: run with --gui where there is a display)\n");
